@@ -1,5 +1,7 @@
+```
+
 Day 4
-Made Wiki, found assembly mnemonics were missing in Ghidra for SH-2 decompilation...
+Made Wiki, adding progress.md. Found assembly mnemonics were missing '??' in Ghidra for SH-2 decompilation...
 
 Day 3
 Found all the 62 CPU instructions from datasheets.
@@ -10,3 +12,5 @@ Ghidra disassembly extracting functions, first c file.
 
 Day 1
 Binary files extracted with prg files which seem to contain string data. Have an index of all files/file-types in ROM.
+
+```
