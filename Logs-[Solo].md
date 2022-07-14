@@ -1,7 +1,7 @@
 ```
 
 Day 4
-Made Wiki, adding progress.md. Found assembly mnemonics were missing '??' in Ghidra for SH-2 decompilation...
+Made Wiki, adding progress.md assembly.md and other docs. Found assembly mnemonics were missing '??' in Ghidra for SH-2 decompilation...
 
 Day 3
 Found all the 62 CPU instructions from datasheets.
