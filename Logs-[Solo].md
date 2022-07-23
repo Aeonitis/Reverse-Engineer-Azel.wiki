@@ -1,5 +1,8 @@
 ```
 
+Day 5
+I think "BTL" prefixed PRGs may be Battle config scripts... Raised issue #7 whilst scanning 'BTL_A3.PRG'. Also learned architecture is one-to-one with a processor or specifically it's ISA (Instruction-Set-Architecture) but have yet to prove mnemonics '??' vary with multiple components e.g. DSP & VDP in the same binaries...
+
 Day 4
 Made Wiki, adding progress.md assembly.md and other docs. Found assembly mnemonics were missing '??' in Ghidra for SH-2 decompilation...
 
