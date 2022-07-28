@@ -1,5 +1,16 @@
+# Sega Saturn
 
-## Processors
+## Crazy Facts
+I'll compile the shocking facts I gather about this console here.
+
+- It has a total of 8 processors!!!
+
+
+
+
+## Known Facts (Moderately known)
+
+### Processors
 - Two Hitachi SuperH-2 7604 32-bit RISC processors at 28.63 MHz (25 MIPS)—each has 4 kB on-chip cache (4-way associative), of which 2 kB can alternatively be used as directly addressable Scratchpad RAM
 - Hitachi VDP 1 32-bit video display processor (running at 28.63 MHz on NTSC and PAL Systems) for sprites/polygons
 - Yamaha VDP 2 32-bit video display processor (running at 28.63 MHz on NTSC and PAL Systems) for backgrounds/video out
@@ -10,7 +21,7 @@
 - Hitachi 4-bit MCU, "System Manager & Peripheral Control" (SMPC)
 
 
-## Memory
+### Memory
 - 1 MiB SDRAM as work RAM for both SH-2 CPUs (faster)
 - 1 MiB DRAM as work RAM for both SH-2 CPUs (slower)
 - 512 KiB VDP1 SDRAM for 3D graphics (Texture data for polygon/sprites and drawing command lists)
@@ -23,7 +34,7 @@
 - 512 KiB Mask ROM for the SH-2 BIOS
 
 
-# Video
+### Video
 > Mostly sourced from [Gamicus](https://gamicus.fandom.com/wiki/Saturn)
 
 The Saturn is equipped with dual custom VDP chips for graphics processing. The VDP1 chip is primarily responsible for sprite generation. Polygon generation is accomplished through manipulation of the sprite engine. Texture mapping and Gouraud shading are also handled by the VDP1.
@@ -81,7 +92,7 @@ Programmable display resolution:
 
 
 
-# Audio
+### Audio
 
 > Mostly sourced from [Gamicus](https://gamicus.fandom.com/wiki/Saturn)
 
