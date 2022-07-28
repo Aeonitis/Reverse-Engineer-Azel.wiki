@@ -8,6 +8,8 @@ I did not expect to find even more info in CD-Drive documentation tbh, it was hi
 
 I am in the process of having an anomalies page, so that I can share interesting phenomenons, but they may be useful in correlating triggers in the game code, till I can certainly prove they are certainly causal. This will be shared soon. I might have found a Command File Execution within the strings. 
 
+I also discovered that the PRG file format is an almost mythical file format, still too early to tell.
+
 To be continued...
 
 ---
