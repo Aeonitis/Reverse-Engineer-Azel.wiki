@@ -3,7 +3,8 @@
 ## Crazy Facts
 I'll compile the shocking facts I gather about this console here.
 
-- It has a total of 8 processors!!!
+- It has a total of 8 processors!!! 2 SH-2s, 1 M68EC000, 1 DSP, 2 VDPs, 1 SH-1, 1 SCU.
+
 
 
 
