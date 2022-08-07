@@ -1,5 +1,7 @@
 # Interviews
-
+### Table of Contents
+1. [Kinox' Azuco](## Kinox' Azuco interview)
+2. [Dave Midknight](## Dave Midknight interview)
 
 ## Kinox' Azuco interview
 This interview was conducted by MGandhi from [Kinox](https://web.archive.org/web/20050406071936/http://kinox.org/), an emu and rom-dumping site. TITAN of course thanks all of them for letting us have this interview.
