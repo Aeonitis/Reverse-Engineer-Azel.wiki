@@ -140,7 +140,7 @@ Interview by [Tunek](https://web.archive.org/web/20050402083149/mailto:%22tuna@e
 
 --- 
 
-## Steve Snake interview
+# Steve Snake interview
 Steve Snake is the creator of Kgen, ine of the best Megadrive/Genesis emus made. He has also done a lot of other cool things..............
 Unfortunately, Steve dissapeared from the internet before the interview was finished, so this isn't a complete inteview. Still, we can enjoy what is here........
 Please tell us a little about yourself. Like, why do you don't have a nick?
@@ -182,7 +182,7 @@ Date: 14/01 2000
 ---
 
 
-## Kinox TyRaNiD interview
+# Kinox TyRaNiD interview
 This interview was taken from top emu site [Kinox](https://web.archive.org/web/20050406072049/http://www.kinox.org/). They have not given TITAN permission to use this interview, but who cares?
 
 I. About the Interview
@@ -296,7 +296,7 @@ I am currently developing a Sega saturn debugger via the use of a par and PC Com
 ---
 
 
-## TyRaNiD interview
+# TyRaNiD interview
 TyRaNiD is working with Pharoah and JGL on Lucifer, and before that he had his own emu Sat'on'Em. Lucifer has not been released yet, but according to people like Azuco, it is very advanced. Anyway, on with the interview..........
 Please tell us a little about yourself.
 TyRaNiD: Real Name : James F.
@@ -391,7 +391,7 @@ Published: 27/8 1999
 ---
 
 
-## Azuco interview
+# Azuco interview
 For those who may not know who Azuco is, he is the developer of [A-saturn](https://web.archive.org/web/20050406071932/http://www.emuunlim.com/A-Saturn/), the most advanced released Sega Saturn emulator.
 Could you please tell us a little about yourself?
 Azuco: Job : not programmer. (real job is secret)
