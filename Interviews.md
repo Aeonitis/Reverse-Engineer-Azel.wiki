@@ -589,3 +589,19 @@ But the real purpose of this site is that it will somehow help the emu community
 - [Tunek](https://web.archive.org/web/20050420002247/mailto:%22tuna@ebox.tninet.se%22)
 
 And if you wanna know why this site is so fucking blue, it's because Anders like fucking blue.
+
+
+
+# 26/8/2000 - The bitter end..........
+TITAN will die. There are many reasons why, but those are not important.
+The important thing is that when TITAN started it was the only site focusing on Saturn emulation. Now it isn't.
+The only reason why TITAN got started was the fact that it was totally unique. But when that is gone, all that is left is to become 'better' than the competion. And why waste energy on that?
+And we all have to move forward, progress and hopefully become 'more'. But TITAN won't ever become anything it isn't already.
+And that's why it must die. So, no more jokes that no one got.
+No more references to songs.
+No more 'Check it out here........'
+Basicly, no more TITAN.
+
+"I would like to thank everyone who helped TITAN come true. TyRaNiD, for making all the contributions to the site, and for making me make one in the first place. Anders who has done all the graphics and tought me frames. Azuco for being cool and creating A-saturn. Alucard and Ben-J for being helpful. Scarrow for releasing Hyperion. Denis for his contributions. And everyone else who has ever helped me but I am to stupid to remember. And a special thanks to the guy who fell for my Åbro joke. You gave me a smile all day!!!
+Take care!!
+-tuna (used to be known as Tunek)
