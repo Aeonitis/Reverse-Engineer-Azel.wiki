@@ -574,3 +574,18 @@ g (or better t4 in case that there is no ending or loop)
 Written by Denis
 Published on TITAN, http://user.tninet.se/~puc549i
 ```
+
+
+# About
+Currently, there isn't to my knowledge any good Sega Saturn emulation pages. So, TyRaNiD of Lucifer and Sat'on'Em fame and I discussed a bit how such a page should be, and I didn't listen a bit and together with hobby web designer Anders Pettersson I made this site. i hope that this will be a useful site for everyone that is interested in Saturn emulation, whether or not you're an emu coder, a total beginner to the emu scene or just someome who thinks it's cool that the Saturn finally is on the brink of being at least partially emulated. this is what we will do.
+We will focus on emulators that are being developed. Having old emus that don't do shit won't do us or you any good.
+We will try our best to help out all of those who are new to saturn emulation.
+We will help emu coders looking for technical info, help from other coders and just help them get exposure.
+We will have cool features and interviews with emu coders, and maybe even some game programmers.
+We will try to educate every lamer so they stop being lamers and realise that you don't get everything served on a plate in the real world. And that they should have respect for people who do something for them. And we hope that a lot of people who visit this site will also contribute to it, from helping people out on the forum, making features and tipping us on news.
+
+But the real purpose of this site is that it will somehow help the emu community so whe one day will see a Saturn emulutor that is as good as zsnes or neorage. And to all of those that say "What's the fucking point with a saturn emu page when all the emulators suck big time!?" I really don't have an good answer. The only one I have is: "Someday, when you finally play NiGHTS and Panzer Saga on your PC, you will be glad to have witnessed all the small steps that led to it."
+
+- [Tunek](https://web.archive.org/web/20050420002247/mailto:%22tuna@ebox.tninet.se%22)
+
+And if you wanna know why this site is so fucking blue, it's because Anders like fucking blue.
