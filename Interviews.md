@@ -1,9 +1,4 @@
-# Interviews
-### Table of Contents
-1. [Kinox' Azuco](# Kinox' Azuco interview)
-2. [Dave Midknight](# Dave Midknight interview)
-
-## Kinox' Azuco interview <a name="Kinox' Azuco interview"></a>
+# Kinox' Azuco interview
 This interview was conducted by MGandhi from [Kinox](https://web.archive.org/web/20050406071936/http://kinox.org/), an emu and rom-dumping site. TITAN of course thanks all of them for letting us have this interview.
 
 "Azuco is the author of A-Saturn, one of the most advanced Saturn emulator, he's also developing an open-source x68000 emulator.
@@ -91,7 +86,7 @@ I'll release the source code when A-SATURN cans run game.....
 ---
 
 
-## Dave Midknight interview <a name="Dave Midknight interview"></a>
+# Dave Midknight interview
 
 This is a interview with Dave Midknight, developer of [PowerSEmu](https://web.archive.org/web/20050402083149/http://home.germany.net/100/108514/) and was conducted 4/12 1999. Enjoy..........
 Please tell us a little about yourself.
