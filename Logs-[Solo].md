@@ -2,7 +2,7 @@ Day 6 (July 2022)
 
 This was essentially the result of two broken up sessions so it could have been Days 6 & 7, let me digress!
 
-Found first read file in Sega Saturn, stated in the **_Disc Format Standards Specification Sheet_** document. Found a way to convert PCM files to WAV but am faced with the effort to convert all files, although I am relieved I possibly found my way through all the PCM bytes, but yet to fully confirm a mono stereo dual dialogue issue I came across, where different files are stored in each of the two stereo channels. SND files may be resolved along that path...
+Found first read file in Sega Saturn, stated in the **_Disc Format Standards Specification Sheet_** document. Found a way to convert PCM files to WAV but am faced with the effort to convert all files, although I am relieved I possibly found my way through all the PCM bytes, but yet to fully confirm a 'dual-monos-in-stereo' dual dialogue issue I came across, where different files are stored in each of the two stereo channels. SND files may be resolved along that path...
 
 I did not expect to find even more info in CD-Drive documentation tbh, it was highly undermined. Should be the first starting point in hindsight! The three *.TXT files in the disc with the ABS, CPY & BIB have now been fully decrypted and I am proud to say that I have the least important files fully understood and decrypted. They will however not be counted on the Progress section of my repo for now >_<
 
