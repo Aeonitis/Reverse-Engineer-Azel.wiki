@@ -1,1 +1,1 @@
-_"Everything has beauty, but not everyone sees it."_ - Confucius (Probably not talking about Sega Saturn Development & Hate)
+_"Everything has beauty, but not everyone sees it."_ - Confucius (Probably not talking about Sega Saturn Development or Hatred)
