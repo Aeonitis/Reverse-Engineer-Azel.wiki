@@ -1,4 +1,5 @@
 Day 7 (Feb 2023)
+
 Have been going through Atari Assembly to ease myself into SH2 and hardware knowledge. Did a multi-regional checksum. It shed some light on where most differences lied with the Japanese and English releases of the first disk. I had come across some interesting videos e.g. the Gamehut youtube video about the difficulties of programming for the DSP. All documentation I collected was also linked to this project as I believe I may need to refer to them again in the future.
 
 ---
