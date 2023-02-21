@@ -1,7 +1,6 @@
-# Tools
 Compiling tools I might use here.
 
-## Debugging Tools
+# Debugging Tools
 
 Yabause: Yabause is an open-source Sega Saturn emulator that includes a built-in debugger. The debugger can be accessed by launching the emulator in debug mode, and it allows users to step through the game code and analyze how it is executing.
 
