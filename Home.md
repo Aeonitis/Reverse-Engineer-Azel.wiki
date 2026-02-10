@@ -1,3 +1,3 @@
 Welcome to the Reverse-Engineer-Azel wiki!
 
-[Discord](https://discord.gg/ARFBBmy9)
+Join the [Discord](https://discord.gg/ARFBBmy9)
